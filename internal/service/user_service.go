@@ -2,6 +2,7 @@ package service
 
 import (
 	"context"
+	"encoding/json"
 	"errors"
 	"fmt"
 	"log"
@@ -139,6 +140,12 @@ func (s *UserService) handleVisitorLogin(ctx context.Context, req request.LoginR
 	var clientIp = ctx.Value("clientIp").(string)
 	var longIp = strconv.Itoa(int(helpers.IPToLong(clientIp)))
 	var userInfo model.UserInfo
+	var deviceInfo = form.DeviceInfo
+	var deviceInfoModel request.DeviceInfoDetail
+	if deviceInfo != "" {
+		json.Unmarshal([]byte(deviceInfo), &deviceInfoModel)
+	}
+
 
 	// 根据
 	platformID := func() string {
