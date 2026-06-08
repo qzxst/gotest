@@ -1,0 +1,35 @@
+{
+  "common": {
+    "success": "Success",
+    "error": "Error",
+    "invalid_request": "Invalid request",
+    "missing_parameter": "Missing required parameter",
+    "unauthorized": "Unauthorized",
+    "forbidden": "Forbidden",
+    "not_found": "Not found",
+    "server_error": "Server error"
+  },
+  "user": {
+    "login_success": "Login successful",
+    "login_failed": "Login failed",
+    "password_incorrect": "Password is incorrect",
+    "user_not_found": "User not found",
+    "user_already_exists": "User already exists",
+    "registration_success": "Registration successful",
+    "please_login": "Please login first"
+  },
+  "order": {
+    "order_created": "Order created successfully",
+    "order_not_found": "Order not found",
+    "order_cancelled": "Order cancelled successfully",
+    "invalid_order_status": "Invalid order status",
+    "order_amount_invalid": "Order amount is invalid"
+  },
+  "validation": {
+    "email_invalid": "Invalid email address",
+    "password_too_short": "Password must be at least 6 characters",
+    "username_required": "Username is required",
+    "invalid_action_format": "Invalid action format, standard: controller.action",
+    "missing_action": "Missing action parameter"
+  }
+}

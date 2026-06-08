@@ -1,0 +1,442 @@
+appName: "i77club"
+msgAppName: "I77.CLUB"
+mainAppId: 13001
+
+# 加密相关
+encryptSalt: "z;^kA;S-djew5:XKUY|J](1ugPy@~}cH"
+serverEncrypt: "D84fntnMk0qnyH8gyKx4o7PIdNORV1qw"
+encryptSerctKey: "I;^kA;S-@#3S:ACXAS|J](1*$&2D@~}cH"
+
+# 传递给客户端的参数
+_toClientVars:
+  webUrl: "http://192.168.1.100/z8_php/apps/i77club/web/api/index.php"
+  feedbackUrl: "http://192.168.1.100/z8_php/apps/i77club/web/api/feedback.php"
+  apiUrl: "http://192.168.1.100/z8_php/apps/i77club/web/api/api.php"
+  uploadUrl: "http://192.168.1.100/z8_php/apps/i77club/web/api/avatar_upload.php"
+  agentUrl: "http://192.168.1.100/z8_php/apps/i77club/web/api/index.php"
+  downloadUrl: "https://static.i77club.bet/static/apk/i77club.apk"
+  downloadIosUrl: "https://static.i77club.bet/mobileconfig/i77club.mobileconfig"
+  chipsMultiple: 100
+  payWithWebView: 0
+  isPanOpen: 1
+  isAdaharOpen: 1
+  showBindingBeforePay: 0
+  screenShotOpen: 1
+  gameUrl: "http://br.bet999.io"
+  reportInterval: 30
+
+firstWithdrawLimit: 110
+shareDomain: "https://share.i77club.bet"
+shareDomain2: "https://sharewap.i77club.bet"
+shareHost: "https://share.i77club.bet"
+upmasterDomain: "https://www.i77club.club"
+agentOpen: 0
+magicPropOpen: 0
+
+leavePop:
+  popSecond: 5
+  popOpen: 0
+
+facebookOpen: 1
+
+# 静态资源
+assetsUrl: "http://192.168.1.100/z8_php/apps/i77club/web/static/"
+commonUrl: "http://192.168.1.100/z8_php/apps/777server/web/static/common/"
+gameIconsUrl: "http://192.168.1.100/z8_php/apps/777server/web/static/common/AllGameIcons/"
+agentAssetsUrl: "http://192.168.1.100/z8_php/apps/i77club/web/static/"
+arApiUrl: "http://192.168.1.100/z8_php/apps/i77club/web/api/createQrImg.php"
+cdnApiUrl: "http://192.168.1.100/z8_php/apps/i77club/web/static/api/"
+
+# 审核配置
+appReview:
+  appIds: []
+  versions: []
+  playCount: 0
+  blackUids: []
+  blackIps: []
+  allowCountry:
+    - "泰国"
+    - "缅甸"
+    - "老挝"
+    - "柬埔寨"
+    - "印度尼西亚"
+    - "台湾省"
+    - "香港"
+    - "澳门"
+    - "越南"
+    - "马来西亚"
+    - "台湾省台北市"
+    - "局域网"
+
+# 证件类型
+bankList:
+  - { key: "CPF", name: "CPF" }
+  - { key: "PHONE", name: "PHONE" }
+  - { key: "EMAIL", name: "EMAIL" }
+
+# 热更新配置
+hotfixConfig:
+  - [552, 556]
+  - [560, 561, 564]
+  - [562, 563]
+
+customService: []
+
+publishVer: 0
+areaCode: 91
+timezone: "Asia/Kolkata"
+phpPath: "/usr/bin/php"
+
+# 数据库
+db:
+  - ["192.168.1.100:3306", "root", "W78af1UyPxvGAmPjyZLR7bC6VFw3ec1B"]
+
+db2:
+  - ["192.168.1.100:3306", "root", "W78af1UyPxvGAmPjyZLR7bC6VFw3ec1B"]
+
+# Redis
+redisOnline: ["192.168.1.100", 32080]
+redisFriend: ["192.168.1.100", 32080]
+RedisImportant: ["192.168.1.100", 32080]
+redisActivity: ["192.168.1.100", 32080]
+redisInvite: ["192.168.1.100", 32080]
+redisUserinfo: ["192.168.1.100", 32080]
+redisWheel: ["192.168.1.100", 32080]
+redisTreasureBox: ["192.168.1.100", 32080]
+redisPush: ["192.168.1.100", 32080]
+redisQueue: ["192.168.1.100", 32080]
+redisLimit: ["192.168.1.100", 32080]
+redisCommon: ["192.168.1.100", 32080]
+redisDailyData: ["192.168.1.100", 32080]
+redisIpCheck: ["192.168.1.100", 32080]
+redisGameLog: ["192.168.1.100", 32080]
+redisRank: ["192.168.1.100", 32080]
+
+logLevel: "DEBUG"
+
+dataCenter:
+  ip: "192.168.1.100"
+  port: 3888
+  realtimeUrl: "http://idata-dev.ipalmplay.com/api.php"
+
+dataCenter2:
+  ip: "192.168.1.100"
+  port: 1080
+  realtimeUrl: "http://idata2-dev.ipalmplay.com/api.php"
+
+openUdpDataCenter: 1
+apiRetDataFormat: "json"
+openGame: 1
+
+innerIp:
+  - "192.168.1.100"
+
+operatorTypes:
+  chips: "金币"
+  withdraw: "可提现额度"
+
+smsConfig:
+  type: 3
+  tpId: 479961
+
+loginJwt:
+  header:
+    typ: "JWT"
+    alg: "HS256"
+  secret: "vxah3P8p142boh494tXletkx7xmz9bo1"
+
+# 支付与提现配置
+allowTenStoreGoods: [800, 801, 803]
+phoneDefaultLength: 10
+phoneDefaultAreaNos:
+  [73, 74, 75, 76, 78, 79, 84, 88, 89, 90, 91, 93, 94, 95, 96, 99]
+
+rechargeConfig:
+  minAmount: 5
+  maxAmount: 10000000000
+
+withdrawConfig:
+  minOfSingleAmount: 100
+  maxOfSingleAmount: 999999
+  numOfDailyLimit: 3
+  rateOfFee: 0
+
+unitCode: "₹"
+withDrawSwitch: "payu" # 根据你的常量调整
+
+registeChips: 800
+reviewRegisteChips: 1000
+picturePath: "http://192.168.1.100/z8_php/apps/777vip/web/static/image/spicture/h5_tou_0"
+
+# 统计发放的 remarks
+fafangRemarks:
+  - "99999"
+  - "26093"
+  - "26077"
+  - "26207"
+  - "26098"
+  - "26213"
+  - "26212"
+  - "26214"
+  - "26217"
+  - "26241"
+  - "26218"
+  - "26219"
+  - "26215"
+  - "26216"
+  - "26220"
+  - "26093"
+  - "26104"
+  - "26209"
+  - "26210"
+  - "25047"
+  - "26223"
+  - "296"
+  - "297"
+  - "26231"
+  - "26236"
+
+# 数据埋点类型
+statisticsLogType:
+  1: "new"
+  2: "active"
+  3: "guest"
+  4: "phoneUsers"
+  5: "FBUser"
+  6: "Number of active sub-games"
+  7: "people who code in the sub-game"
+  8: "code 20"
+  9: "code 100"
+  10: "code 1000"
+  11: "Improve the number of registered people"
+  12: "people to click the active tasks"
+  13: "people to click the recharged"
+  14: "people to click the shop"
+  15: "people to click the Email"
+  16: "people to click customer service"
+  17: "people to click the activity"
+  18: "people to click the VIP"
+  19: "people to click the withdraw"
+  20: "Number of enter the game"
+  21: "Number of new users entering the game"
+  22: "Number of active game users"
+  23: "total code"
+  24: "game coding"
+  25: "new users in-game coding"
+  26: "Active user in-game coding"
+  27: "The average stay time of users entering the game"
+  28: "The rules of the game describe the number of clicks"
+  29: "The number of times the lottery record was clicked"
+  30: "The number of times the play record was clicked"
+  31: "golden pig click entry"
+  32: "golden pig click rule"
+  33: "golden pig click big view"
+  34: "golden pig consume over"
+  35: "golden pig recharge"
+  36: "golden pig recharge over"
+
+robotConfig:
+  roomTypes:
+    # oconst::ROOM_TYPE_FGF => 'TP' （建议在代码中映射常量）
+    ROOM_TYPE_FGF: "TP"
+    ROOM_TYPE_TP_JOKER: "JOKER"
+  cardTypes:
+    1: "豹子"
+    2: "同花顺"
+    3: "789及以上顺子"
+    4: "789以下顺子"
+    5: "A/K金花"
+    6: "K以下金花"
+    7: "7及以上对子"
+    8: "7以下对子"
+    9: "A高牌"
+    10: "K高牌"
+    11: "Q高牌"
+    12: "J高牌"
+    13: "10高牌"
+    14: "9高牌"
+    15: "8高牌"
+    16: "7及以下高牌"
+
+limitGameOpen: 1
+shopRecommend: [100]
+minCarry: 100
+freeGameLimitTime: 1675996200 # strtotime('20230210 07:00:00')
+
+# 未充值玩家扶持打压配置
+newUnRechargeConfig:
+  slotConfig:
+    1:
+      range: [0, 30]
+      levelConfig:
+        2: { support: 3500, suppress: 1000 }
+        3: { support: 2500, suppress: 150 }
+        4: { support: 2000, suppress: 100 }
+      config:
+        initLevel: 2
+        maxLevel: 4
+        supportState: 1
+        suppressState: 0
+        ctrlLowMoney: 100
+        ctrlOtherLevel: [21, 20, 31, 40]
+    2:
+      range: [31, 50]
+      levelConfig:
+        2: { support: 5000, suppress: 1000 }
+        3: { support: 4000, suppress: 150 }
+        4: { support: 3000, suppress: 100 }
+        5: { support: 2000, suppress: 100 }
+      config:
+        initLevel: 2
+        maxLevel: 5
+        supportState: 1
+        suppressState: 0
+        ctrlLowMoney: 100
+        ctrlOtherLevel: [21, 20, 31, 40]
+    3:
+      range: [51, 100]
+      levelConfig:
+        2: { support: 8000, suppress: 1000 }
+        3: { support: 6000, suppress: 500 }
+        4: { support: 4500, suppress: 500 }
+        5: { support: 3000, suppress: 100 }
+      config:
+        initLevel: 2
+        maxLevel: 5
+        supportState: 1
+        suppressState: 0
+        ctrlLowMoney: 100
+        ctrlOtherLevel: [21, 20, 31, 30, 41]
+  2: { support: 4000, suppress: 1000 }
+  3: { support: 4000, suppress: 150 }
+  4: { support: 2500, suppress: 100 }
+  config:
+    initLevel: 2
+    maxLevel: 4
+    supportState: 1
+    suppressState: 0
+    ctrlLowMoney: 100
+    ctrlOtherLevel: [21, 20, 31]
+  miniGameConfig:
+    - { level: 2, base: 100, support: 70, suppress: 50 }
+    - { level: 3, base: 100, support: 70, suppress: 50 }
+    - { level: 4, base: 100, support: 70, suppress: 50 }
+
+firstPayBonusUid: 19260
+newUnRechargeUid: 19627
+newUnRechargeLowRate: 0
+newUnRechargeLowMoney: 500
+newUnRechargeLowNum: 80
+newUnRechargeCtrlRerun: 1
+firstPayBonusPackageLimit: [5036, 1241]
+
+slotMinBetNum: 100
+slotMinBetOpen: 1
+limitUserProcessLimit: [1241]
+settingPaywayHide: ["WAISTCOATPAY", "CASHPAY"]
+numRechargeLimit: 2
+numRechargeLimitAmount: 50
+hideLowBetChipsOpen: 1
+slotRerunNum: 80
+slotFreeRuleOpen: 1
+prizeRechargeLimitAmount: 200
+
+totalRechargeLimitGames:
+  default:
+    ROOM_TYPE_CLASSIC_DICE: 150
+    ROOM_TYPE_TOWER_LEGEND: 150
+    ROOM_TYPE_COIN_FLIP: 150
+    ROOM_TYPE_PLINKO: 150
+    ROOM_TYPE_MINE_CLEARANCE: 150
+    ROOM_TYPE_FOOTBALL: 150
+    ROOM_TYPE_ROCKET_HASH: 150
+    ROOM_TYPE_ROCKET: 150
+    ROOM_TYPE_ROCKET_VARIANT: 150
+    ROOM_TYPE_FISHV2: 150
+    ROOM_TYPE_ROCKET_BLACK: 150
+    ROOM_TYPE_ROCKET_VARIANT_BLACK: 150
+    ROOM_TYPE_ROCKET_HASH_BLACK: 150
+    ROOM_TYPE_ROCKET_ROLETA: 200
+    ROOM_TYPE_BLACKJACK: 200
+    ROOM_TYPE_DRAGONTIGER: 200
+    ROOM_TYPE_TPWAR: 200
+
+limitGameAppId: 5000
+
+slotBetLimit:
+  miniBet:
+    10000: 100
+    30000: 200
+    100000: 300
+    300000: 600
+  multiplier:
+    - { range: [0, 10000], minBetNum: 100 }
+    - { range: [10000, 30000], minBetNum: 150 }
+    - { range: [30000, 100000], minBetNum: 300 }
+    - { range: [100000, 300000], minBetNum: 500 }
+    - { range: [300000, 9999999999], minBetNum: 800 }
+
+getChannelMinBet: 1000
+21GameStartDate: "20240828"
+locale: "en"
+multiLanguageSwitch: 1
+supportLanguages: ["ind", "en"]
+guestAuto: 1
+openGuest: 1
+loginAccountType: 1
+
+items:
+  - name: "reports"
+    route: "Promotion/reports"
+    icon: "icon-star-empty"
+    roles: [1]
+    supperOnly: false
+
+adjustLinkDomain: []
+
+landing:
+  - appIds: [13015, 13016, 13017, 13018]
+    title: "JET21.FUN"
+    keywords: "jet21 club,jet21 game,jet21 apk,jet21 app download,jet21 casino,jet21 online gaming,jet21 india,jet21 aviator pro,jet21 dragon tiger,jet21 teen patti,jet21 andar bahar,jet21 slots,jet21 real cash,jet21 signup bonus,jet21 secure gaming,jet21 mobile app,jet21 7up 7down,jet21 south asia,jet21 betting,jet21 cash withdrawal,jet21 fantasy cricket,jet21 fun"
+    icon: "./filesfm/13015_icon.png"
+    favicon: "./filesfm/13015_favicon.ico"
+    banner:
+      - "./filesfm/13015_banner_1.png"
+      - "./filesfm/13015_banner_2.png"
+      - "./filesfm/3.png"
+      - "./filesfm/4.png"
+      - "./filesfm/13015_banner_5.png"
+
+allowRemarks:
+  26217: "VIP每日奖励"
+  26241: "VIP每周奖励"
+  26218: "VIP每月奖励"
+  26219: "VIP升级奖励"
+  26228: "VIP玩牌返利"
+  26232: "首充活动赠送"
+  26234: "普通充值赠送"
+  26267: "每日充值赠送"
+  26281: "充值次日返利"
+  26282: "每日下注奖励"
+  26285: "利息宝利息"
+  26288: "转盘活动奖励"
+  26289: "破产充值赠送"
+  26290: "破产补助赠送"
+  26291: "VIP邮件奖励"
+  26292: "VIP邮件充值奖励"
+  26293: "兑换码活动奖励"
+  42030: "代理赚钱提取"
+  26296: "充值转盘Silver转盘奖励"
+  26297: "充值转盘Gold转盘奖励"
+  26298: "充值转盘Diamond转盘奖励"
+  26300: "充值转盘Supreme转盘奖励"
+  26301: "充值转盘奖励"
+  25001: "管理员操作"
+  26302: "充值7日签到奖励"
+  26303: "充值7日签到充值多送"
+  25056: "邮件推送奖励"
+  26305: "提款卡使用"
+
+quitGame:
+  popShare:
+    winMoney: 5000

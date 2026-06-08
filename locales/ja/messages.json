@@ -1,0 +1,35 @@
+{
+  "common": {
+    "success": "成功",
+    "error": "エラー",
+    "invalid_request": "無効なリクエスト",
+    "missing_parameter": "必須パラメータがありません",
+    "unauthorized": "未認証",
+    "forbidden": "禁止",
+    "not_found": "見つかりません",
+    "server_error": "サーバーエラー"
+  },
+  "user": {
+    "login_success": "ログイン成功",
+    "login_failed": "ログイン失敗",
+    "password_incorrect": "パスワードが正しくありません",
+    "user_not_found": "ユーザーが見つかりません",
+    "user_already_exists": "ユーザーは既に存在します",
+    "registration_success": "登録成功",
+    "please_login": "最初にログインしてください"
+  },
+  "order": {
+    "order_created": "注文が正常に作成されました",
+    "order_not_found": "注文が見つかりません",
+    "order_cancelled": "注文がキャンセルされました",
+    "invalid_order_status": "無効な注文ステータス",
+    "order_amount_invalid": "注文金額が無効です"
+  },
+  "validation": {
+    "email_invalid": "無効なメールアドレス",
+    "password_too_short": "パスワードは最低6文字である必要があります",
+    "username_required": "ユーザー名が必要です",
+    "invalid_action_format": "無効なアクション形式、標準: controller.action",
+    "missing_action": "アクションパラメータがありません"
+  }
+}

@@ -1,0 +1,47 @@
+server:
+  port: "8081"
+  mode: "release" # 改为 release 模式，消除警告并提升性能
+  base_path: "/api/v1"
+
+database:
+  type: "mysql"
+  host: "192.168.1.100"
+  port: "3306"
+  user: "root"
+  password: "W78af1UyPxvGAmPjyZLR7bC6VFw3ec1B"
+  dbname: "z8_idata"
+  charset: "utf8mb4"
+
+redis:
+  addr: "localhost:6379"
+  password: ""
+  db: 0
+
+jwt:
+  secret: "123456"
+  expires: 7200
+
+# 日志配置
+log:
+  level: "debug" # 日志级别: debug, info, warn, error, fatal
+  format: "json" # 日志格式: json, console
+  output: "both" # 输出方式: file, console, both
+  file_path: "./logs" # 日志文件路径
+  file_name: "app.log" # 日志文件名
+  max_size: 100 # 单个日志文件最大大小（MB）
+  max_backups: 30 # 保留旧文件的最大数量
+  max_age: 7 # 保留旧文件的最大天数
+  compress: true # 是否压缩旧文件
+  show_line: true # 是否显示代码行号
+  request_log: true # 是否记录请求日志
+  request_log_file: "request.log" # 请求日志文件名
+app:
+  local: "en"
+  debug: true
+appName: "i77club"
+msgAppName: "I77.CLUB"
+mainAppId: 13001
+
+encryptSalt: "z;^kA;S-djew5:XKUY|J](1ugPy@~}cH"
+serverEncrypt: "D84fntnMk0qnyH8gyKx4o7PIdNORV1qw"
+encryptSerctKey: "I;^kA;S-@#3S:ACXAS|J](1*$&2D@~}cH"
